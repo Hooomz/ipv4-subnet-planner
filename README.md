@@ -12,7 +12,7 @@ A clean, test-covered Python CLI tool for IPv4 subnetting and Variable Length Su
 ## Installation
 
 ```bash
-python -m venv .venv
+python3 -m venv .venv
 source .venv/bin/activate
 pip install -e ".[dev]"
 ```
@@ -39,3 +39,7 @@ subnet-planner vlsm 192.168.10.0/24 --req Engineering:60 --req Guests:25 --json
 ruff check .
 pytest -v
 ```
+
+## Repository
+
+`https://github.com/Hooomz/ipv4-subnet-planner`
